@@ -1,0 +1,29 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: antiquewhite;
+    color:pink;
+}
+
+h1 {
+    color:burlywood;
+}
+
+a {
+    color:lightblue;
+    text-decoration: none;
+}
+
+a:hover {
+    color:plum;
+}
+
+ul > li {
+
+    font-weight: bold;
+}
+
+h1 + p {
+    background-color: greenyellow;
+    padding: 18px;
+    border-radius: 5px;
+}
